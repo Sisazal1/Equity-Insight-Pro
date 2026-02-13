@@ -1,0 +1,5 @@
+{
+  "name": "EquityInsight Pro",
+  "description": "A professional-grade equity analysis tool utilizing fundamental scoring models and Gemini-powered research reports for institutional-grade stock evaluations.",
+  "requestFramePermissions": []
+}
